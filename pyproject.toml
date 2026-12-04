@@ -1,0 +1,13 @@
+[project]
+name = "roundlog"
+version = "1.0.0"
+description = "A simple kickboxing and gym workout tracker"
+requires-python = ">=3.11"
+dependencies = ["streamlit>=1.40,<2", "pandas>=2.2,<3"]
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "pdoc>=15,<17"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
