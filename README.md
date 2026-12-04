@@ -88,12 +88,4 @@ Open `html/index.html` in a browser. The Python files have docstrings for pdoc.
 - pdoc: code documentation (development).
 - sqlite3, dataclasses, datetime, csv: included with Python.
 
-## Helpful references
 
-- https://docs.streamlit.io/
-- https://docs.streamlit.io/develop/concepts/app-testing
-- https://docs.python.org/3/library/sqlite3.html
-- https://docs.pytest.org/
-- https://pdoc.dev/
-
-See `DEMO.md` for a seven-minute class demonstration outline and backup recording steps.
